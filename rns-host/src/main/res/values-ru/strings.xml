@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Foreground / alert notifications (ServiceNotificationManager) -->
+    <string name="notif_channel_reticulum_name">Служба сети Reticulum</string>
+    <string name="notif_channel_reticulum_description">Поддерживает работу сети Reticulum в фоновом режиме</string>
+    <string name="notif_channel_rnode_name">Оповещения о подключении RNode</string>
+    <string name="notif_channel_rnode_description">Оповещения при потере соединения с радиомодулем RNode</string>
+    <string name="notif_channel_calls_name">Текущие звонки</string>
+    <string name="notif_channel_calls_description">Уведомление о текущем голосовом звонке; показывает длительность и позволяет завершить звонок</string>
+    <string name="notif_foreground_title">Mesh-сеть Columba</string>
+    <string name="notif_rnode_alert_title">RNode отключён</string>
+    <string name="notif_rnode_alert_text">%1$s: соединение потеряно. Попытка повторного подключения…</string>
+    <string name="notif_sync_title">Синхронизация с узлом ретрансляции…</string>
+    <string name="notif_sync_path_requested">Поиск сетевого маршрута…</string>
+    <string name="notif_sync_link_establishing">Установка соединения…</string>
+    <string name="notif_sync_link_established">Подключено, подготовка запроса…</string>
+    <string name="notif_sync_request_sent">Запрос сообщений…</string>
+    <string name="notif_sync_downloading">Загрузка: %1$d%%</string>
+    <string name="notif_sync_downloading_messages">Загрузка сообщений…</string>
+    <string name="notif_sync_response_received">Обработка ответа…</string>
+    <string name="notif_sync_processing">Обработка…</string>
+    <string name="notif_status_connected">Подключено — Mesh-сеть активна</string>
+    <string name="notif_status_initializing">Запуск Mesh-сети…</string>
+    <string name="notif_status_reconnecting">Повторное подключение…</string>
+    <string name="notif_status_error">Ошибка — нажмите для просмотра</string>
+    <string name="notif_status_disconnected">Отключено</string>
+    <string name="notif_detail_running">Фоновая служба работает. Оставьте оптимизацию батареи отключённой для надёжной доставки сообщений.</string>
+    <string name="notif_detail_initializing">Подключение к Mesh-сети…</string>
+    <string name="notif_detail_reconnecting">Работа службы была прервана. Попытка повторного подключения…</string>
+    <string name="notif_detail_rnode_disconnected">" (RNode отключён)"</string>
+    <string name="notif_detail_rnode_battery">" (заряд RNode: %1$d%%)"</string>
+    <string name="notif_error_foreground_not_allowed">Фоновая служба Android не разрешена — оптимизация батареи может завершить её работу</string>
+    <!-- Received-message notifications posted by :reticulum (ServiceMessageNotifier) while
+        the app process is frozen, killed, or not started yet. Text mirrors the app's
+        notif_channel_messages / notif_generic_message so a notification looks the same
+        whichever process posted it. -->
+    <string name="notif_channel_messages">Сообщения</string>
+    <string name="notif_channel_messages_desc">Уведомления о полученных сообщениях</string>
+    <string name="notif_generic_message">Новое сообщение</string>
+    <!-- Shared flasher progress text -->
+    <string name="flash_parsing_package">Разбор пакета прошивки…</string>
+    <string name="flash_connecting_device">Подключение к устройству…</string>
+    <string name="flash_connect_failed">Не удалось подключиться к устройству</string>
+    <string name="flash_starting">Запуск прошивки…</string>
+    <string name="flash_failed_error">Ошибка прошивки: %1$s</string>
+    <string name="flash_finalizing">Завершение…</string>
+    <string name="flash_resetting_device">Перезагрузка устройства…</string>
+    <!-- ESPTool flasher (ESPToolFlasher) -->
+    <string name="esptool_invalid_package">Некорректный пакет прошивки</string>
+    <string name="esptool_syncing_bootloader">Синхронизация с загрузчиком (bootloader)…</string>
+    <string name="esptool_entering_bootloader">Переход в режим загрузчика (bootloader)…</string>
+    <string name="esptool_enter_bootloader_failed">Не удалось перейти в режим загрузчика (bootloader)</string>
+    <string name="esptool_sync_failed">Не удалось синхронизироваться с загрузчиком (bootloader)</string>
+    <string name="esptool_detecting_chip">Определение чипа…</string>
+    <string name="esptool_setting_baud">Переключение в высокоскоростной режим…</string>
+    <string name="esptool_attaching_flash">Подключение SPI флеш-памяти…</string>
+    <string name="esptool_attach_failed">Не удалось подключить SPI флеш-память: %1$s</string>
+    <string name="esptool_configuring_flash">Настройка флеш-памяти %1$d МиБ…</string>
+    <string name="esptool_configure_flash_failed">Не удалось настроить SPI флеш-память %1$d МиБ: %2$s</string>
+    <string name="esptool_flashing_bootloader">Прошивка загрузчика (bootloader)…</string>
+    <string name="esptool_flashing_partition_table">Прошивка таблицы разделов…</string>
+    <string name="esptool_flashing_application">Прошивка приложения…</string>
+    <string name="esptool_flashing_console">Прошивка образа консоли…</string>
+    <string name="esptool_reboot_command_failed">Не удалось отправить финальную команду перезагрузки: %1$s</string>
+    <string name="esptool_flash_complete">Прошивка завершена!</string>
+    <string name="esptool_manual_boot_instructions">Не удалось синхронизироваться с загрузчиком (bootloader). Это устройство использует встроенный USB (ESP32-S3), для первичной прошивки которого требуется ручной вход в режим загрузчика.\n\nПереведите устройство в режим загрузки вручную:\n1. Удерживайте кнопку PRG (или BOOT)\n2. Нажмите и отпустите кнопку RST\n3. Отпустите кнопку PRG (или BOOT)\n4. Повторите попытку прошивки\n\nПримечание: после установки прошивки RNode дальнейшие обновления будут выполняться автоматически.</string>
+    <string name="esptool_progress_bootloader">Прошивка загрузчика (bootloader): %1$d/%2$d</string>
+    <string name="esptool_progress_partition_table">Прошивка таблицы разделов: %1$d/%2$d</string>
+    <string name="esptool_progress_boot_app0">Прошивка boot app0: %1$d/%2$d</string>
+    <string name="esptool_progress_application">Прошивка приложения: %1$d/%2$d</string>
+    <string name="esptool_progress_console">Прошивка консоли: %1$d/%2$d</string>
+    <string name="esptool_start_failed_bootloader">Не удалось начать передачу загрузчика (bootloader) по адресу 0x%1$s: %2$s</string>
+    <string name="esptool_start_failed_partition_table">Не удалось начать передачу таблицы разделов по адресу 0x%1$s: %2$s</string>
+    <string name="esptool_start_failed_boot_app0">Не удалось начать передачу boot app0 по адресу 0x%1$s: %2$s</string>
+    <string name="esptool_start_failed_application">Не удалось начать передачу приложения по адресу 0x%1$s: %2$s</string>
+    <string name="esptool_start_failed_console">Не удалось начать передачу консоли по адресу 0x%1$s: %2$s</string>
+    <string name="esptool_block_failed_bootloader">Не удалось передать блок загрузчика (bootloader) %1$d/%2$d по адресу 0x%3$s: %4$s</string>
+    <string name="esptool_block_failed_partition_table">Не удалось передать блок таблицы разделов %1$d/%2$d по адресу 0x%3$s: %4$s</string>
+    <string name="esptool_block_failed_boot_app0">Не удалось передать блок boot app0 %1$d/%2$d по адресу 0x%3$s: %4$s</string>
+    <string name="esptool_block_failed_application">Не удалось передать блок приложения %1$d/%2$d по адресу 0x%3$s: %4$s</string>
+    <string name="esptool_block_failed_console">Не удалось передать блок консоли %1$d/%2$d по адресу 0x%3$s: %4$s</string>
+    <string name="esptool_verify_failed_bootloader">Ошибка проверки прошивки загрузчика (bootloader) по адресу 0x%1$s: %2$s</string>
+    <string name="esptool_verify_failed_partition_table">Ошибка проверки прошивки таблицы разделов по адресу 0x%1$s: %2$s</string>
+    <string name="esptool_verify_failed_boot_app0">Ошибка проверки прошивки boot app0 по адресу 0x%1$s: %2$s</string>
+    <string name="esptool_verify_failed_application">Ошибка проверки прошивки приложения по адресу 0x%1$s: %2$s</string>
+    <string name="esptool_verify_failed_console">Ошибка проверки прошивки консоли по адресу 0x%1$s: %2$s</string>
+    <!-- Nordic DFU flasher (NordicDFUFlasher) -->
+    <string name="nordic_invalid_package">Некорректный пакет прошивки: отсутствуют обязательные файлы</string>
+    <string name="nordic_entering_dfu">Переход в режим DFU…</string>
+    <string name="nordic_enter_dfu_failed">Не удалось перейти в режим DFU</string>
+    <string name="nordic_connecting_bootloader">Подключение к загрузчику (bootloader)…</string>
+    <string name="nordic_bootloader_not_found">Не удалось найти устройство в режиме загрузчика (bootloader) после перезагрузки</string>
+    <string name="nordic_connect_bootloader_failed">Не удалось подключиться к загрузчику (bootloader)</string>
+    <string name="nordic_starting_transfer">Запуск передачи по DFU…</string>
+    <string name="nordic_start_packet_failed">Не удалось отправить стартовый пакет DFU</string>
+    <string name="nordic_sending_init">Отправка пакета инициализации…</string>
+    <string name="nordic_init_packet_failed">Не удалось отправить пакет инициализации DFU</string>
+    <string name="nordic_sending_firmware">Отправка прошивки…</string>
+    <string name="nordic_firmware_data_failed">Не удалось отправить данные прошивки</string>
+    <string name="nordic_flash_complete">Прошивка завершена!</string>
+    <string name="nordic_sending_firmware_progress">Отправка прошивки: %1$d/%2$d</string>
+    <!-- Unified RNode flasher (RNodeFlasher) -->
+    <string name="rnode_detecting">Определение RNode…</string>
+    <string name="rnode_not_rnode">Устройство не является RNode</string>
+    <string name="rnode_detection_failed">Ошибка определения: %1$s</string>
+    <string name="rnode_firmware_corrupted">Файл прошивки повреждён</string>
+    <string name="rnode_unsupported_platform">Неподдерживаемая платформа: %1$s</string>
+    <string name="rnode_verifying">Проверка прошивки…</string>
+    <string name="rnode_waiting_reboot">Ожидание перезагрузки устройства…</string>
+    <string name="rnode_preparing">Подготовка…</string>
+    <string name="rnode_could_not_detect">Не удалось определить тип устройства</string>
+    <string name="rnode_preparing_device">Подготовка устройства к обновлению…</string>
+    <string name="rnode_checking_firmware">Проверка наличия прошивки…</string>
+    <string name="rnode_release_not_found">Не удалось найти релиз прошивки</string>
+    <string name="rnode_no_firmware_found">Прошивка для %1$s (%2$s) не найдена</string>
+    <string name="rnode_downloading_firmware">Загрузка прошивки…</string>
+    <string name="rnode_downloading_progress">Загрузка: %1$d КБ / %2$d КБ</string>
+    <string name="rnode_saving_firmware">Сохранение прошивки…</string>
+    <string name="rnode_save_firmware_failed">Не удалось сохранить прошивку</string>
+    <string name="rnode_failed_error">Ошибка: %1$s</string>
+    <string name="rnode_prov_waiting">Ожидание устройства…</string>
+    <string name="rnode_prov_connecting">Подключение к устройству (попытка %1$d)…</string>
+    <string name="rnode_prov_connect_failed">Не удалось подключиться для подготовки к работе. Убедитесь, что устройство подключено и перезагружено.</string>
+    <string name="rnode_prov_checking">Проверка статуса подготовки к работе…</string>
+    <string name="rnode_prov_version_mismatch">Ошибка проверки прошивки: от устройства получена версия %1$s вместо ожидаемой %2$s. Возможно, устройство не перезагрузилось после прошивки. Попробуйте перезагрузить устройство вручную и перепрошить его.</string>
+    <string name="rnode_prov_setting_hash">Установка хеша прошивки…</string>
+    <string name="rnode_prov_hash_mismatch">Ошибка проверки прошивки: хеш прошивки не совпадает с ожидаемым значением. Возможно, устройство не перезагрузилось после прошивки. Попробуйте перезагрузить устройство вручную и перепрошить его.</string>
+    <string name="rnode_prov_preparing_eeprom">Подготовка EEPROM…</string>
+    <string name="rnode_prov_wipe_failed">Не удалось очистить EEPROM</string>
+    <string name="rnode_prov_waiting_reset">Ожидание перезагрузки устройства…</string>
+    <string name="rnode_prov_reconnecting">Повторное подключение (попытка %1$d)…</string>
+    <string name="rnode_prov_reconnect_failed">Не удалось повторно подключиться после очистки EEPROM. Попробуйте отключить и снова подключить устройство.</string>
+    <string name="rnode_prov_writing">Запись информации об устройстве…</string>
+    <string name="rnode_prov_failed">Не удалось подготовить к работе EEPROM устройства</string>
+    <string name="rnode_prov_verifying">Проверка подготовки к работе…</string>
+    <string name="rnode_prov_failed_error">Ошибка подготовки к работе: %1$s</string>
+    <string name="rnode_reset_instructions">Прошивка завершена! Нажмите кнопку RESET на %1$s, чтобы продолжить.</string>
+    <!-- TNC mode controller (TncModeController) -->
+    <string name="tnc_configuring">Настройка параметров радиомодуля…</string>
+    <string name="tnc_config_failed">Не удалось настроить параметры радиомодуля</string>
+    <string name="tnc_config_failed_error">Ошибка настройки: %1$s</string>
+    <string name="tnc_disabling_transport">Отключение режима транспорта…</string>
+    <string name="tnc_disable_failed">Не удалось отключить режим транспорта</string>
+    <string name="tnc_disable_failed_error">Не удалось отключить транспорт: %1$s</string>
+    <!-- Pyxis flash core (PyxisFlashCore) -->
+    <string name="pyxis_starting">Запуск прошивки Pyxis…</string>
+    <string name="pyxis_device_disconnected">USB-устройство не подключено</string>
+    <string name="pyxis_flash_failed">Ошибка прошивки Pyxis</string>
+    <string name="pyxis_manual_boot">Не удалось автоматически войти в загрузчик (bootloader) Pyxis. Переведите T-Deck Plus в режим загрузки ESP32-S3 вручную и повторите попытку.</string>
+    <string name="pyxis_flash_failed_error">Ошибка прошивки Pyxis: %1$s</string>
+    <!-- Firmware downloader (FirmwareDownloader) -->
+    <string name="download_failed_http">Ошибка загрузки: HTTP %1$d</string>
+    <string name="download_failed_error">Ошибка загрузки: %1$s</string>
+</resources>

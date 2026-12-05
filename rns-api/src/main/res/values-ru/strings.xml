@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="battery_profile_maximum_name">Макс. экономия</string>
+    <string name="battery_profile_maximum_description">Максимальное время работы от батареи при более медленной фоновой работе сети и обнаружении.</string>
+    <string name="battery_profile_balanced_name">Сбалансированный</string>
+    <string name="battery_profile_balanced_description">Хорошее время работы от батареи и обычная скорость отклика для большинства пользователей.</string>
+    <string name="battery_profile_performance_name">Не экономить</string>
+    <string name="battery_profile_performance_description">Быстрейшее восстановление маршрутов и максимальный отклик сети ценой повышенного расхода батареи.</string>
+    <string name="failed_interface_unknown_name">Неизвестно</string>
+    <string name="failed_interface_unknown_error">Неизвестная ошибка</string>
+</resources>
